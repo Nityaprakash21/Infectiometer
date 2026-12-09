@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <!-- Inner fluid channel clipping path -->
+    <clipPath id="fav-mercury-clip">
+      <circle cx="-15" cy="0" r="8" />
+      <path d="M -15 -3.8 L 17 -3.8 A 3.8 3.8 0 0 1 17 3.8 L -15 3.8 Z" />
+    </clipPath>
+
+    <!-- Subtle glow filter for dark browser tabs -->
+    <filter id="fav-contrast-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="1" flood-color="#FFFFFF" flood-opacity="0.8" />
+    </filter>
+  </defs>
+
+  <style>
+    .glow-border {
+      filter: url(#fav-contrast-glow);
+    }
+    @media (prefers-color-scheme: light) {
+      .glow-border {
+        filter: drop-shadow(0 1px 1.5px rgba(15, 23, 42, 0.3));
+      }
+    }
+  </style>
+
+  <!-- 45-degree Angled Authentic Clinical Thermometer -->
+  <g transform="translate(32, 32) rotate(-45)">
+    
+    <!-- Outer High-Contrast White Rim (guarantees crystal clarity on dark tabs) -->
+    <g class="glow-border" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round">
+      <circle cx="-15" cy="0" r="11.5" />
+      <path d="M -15 -6.2 L 17 -6.2 A 6.2 6.2 0 0 1 17 6.2 L -15 6.2 Z" />
+    </g>
+
+    <!-- Solid Black Medical Casing -->
+    <g fill="#0F172A" stroke="#0F172A" stroke-width="0.5" stroke-linejoin="round">
+      <circle cx="-15" cy="0" r="10.8" />
+      <path d="M -15 -5.5 L 17 -5.5 A 5.5 5.5 0 0 1 17 5.5 L -15 5.5 Z" />
+    </g>
+
+    <!-- Active Multi-Color Clinical Fluid (Clipped to Channel) -->
+    <g clip-path="url(#fav-mercury-clip)">
+      <!-- Segment 1: Red Bulb & Base (#FF4F4F) -->
+      <circle cx="-15" cy="0" r="8" fill="#FF4F4F" />
+      <rect x="-15" y="-5" width="10" height="10" fill="#FF4F4F" />
+
+      <!-- Segment 2: Warm Sunset Orange (#FF8A3D) -->
+      <rect x="-5" y="-5" width="8" height="10" fill="#FF8A3D" />
+
+      <!-- Segment 3: Amber Gold (#FBBF24) -->
+      <rect x="3" y="-5" width="8" height="10" fill="#FBBF24" />
+
+      <!-- Segment 4: Cyan / Afebrile Benchmark (#38BDF8) -->
+      <path d="M 11 -5 L 17 -5 A 3.8 3.8 0 0 1 17 5 L 11 5 Z" fill="#38BDF8" />
+
+      <!-- Internal Fluid Highlight Shine -->
+      <line x1="-8" y1="-1.6" x2="16" y2="-1.6" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.45" />
+    </g>
+
+    <!-- Graduation Tick Marks pointing UP into fluid from bottom of tube -->
+    <g stroke="#0F172A" stroke-linecap="round">
+      <line x1="-2" y1="3.8" x2="-2" y2="0" stroke-width="1.5" />
+      <line x1="2" y1="3.8" x2="2" y2="1.4" stroke-width="1.2" />
+      <line x1="6" y1="3.8" x2="6" y2="0" stroke-width="1.5" />
+      <line x1="10" y1="3.8" x2="10" y2="1.4" stroke-width="1.2" />
+      <line x1="14" y1="3.8" x2="14" y2="0" stroke-width="1.5" />
+      <line x1="18" y1="3.8" x2="18" y2="1.4" stroke-width="1.2" />
+    </g>
+
+    <!-- Bulb Glass Arc Reflection -->
+    <path d="M -19 -2 A 6 6 0 0 1 -15 -6.5" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" opacity="0.75" />
+
+  </g>
+</svg>
